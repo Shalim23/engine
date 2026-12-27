@@ -8,6 +8,7 @@
 - Dear ImGui editor with all panels detachable; the main window is only the viewport.
 - AI support for live work in the editor.
 - Windows only.
+- Changes to `main` by anyone but the owner need a pull request approved by the owner.
 
 ## Choices
 Status: `assumed` (unproven), `confirmed`, `replaced` (name the successor).
