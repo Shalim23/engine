@@ -9,6 +9,9 @@ Read the decisions and architecture before changing code.
 - [docs/roadmap.md](docs/roadmap.md): next step and milestones
 - [docs/gotchas.md](docs/gotchas.md): traps and workarounds
 
+## Commits
+- No AI co-author trailers.
+
 ## Documentation rules
 - No redundant or unnecessary text.
 - Describe only the current state; update or delete outdated text.
