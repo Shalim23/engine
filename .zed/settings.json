@@ -1,0 +1,10 @@
+{
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "path": ".toolchain/llvm/bin/clangd.exe",
+        "arguments": ["--experimental-modules-support"]
+      }
+    }
+  }
+}

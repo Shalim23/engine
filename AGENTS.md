@@ -9,6 +9,15 @@ Read the decisions and architecture before changing code.
 - [docs/roadmap.md](docs/roadmap.md): next step and milestones
 - [docs/gotchas.md](docs/gotchas.md): traps and workarounds
 
+## Build
+Needs an installed Python 3.9 or newer. From the repository root:
+
+```powershell
+python tools\build.py
+```
+
+It installs what is missing from the toolchain, then configures and builds. Run it once before opening the project in Zed. To get `cmake` and `clang` by name in a PowerShell session, run `.\tools\env.ps1`.
+
 ## Code generation
 - Before any code, agree on interfaces, interaction points and the list of steps.
 - Generate code only when asked: one step per request, then stop.
