@@ -33,4 +33,3 @@ Status: `assumed` (unproven), `confirmed`, `replaced` (name the new choice).
 
 ## Risks
 - Editor: clangd module support is experimental; it needs `--experimental-modules-support` and the compiler's Clang version.
-- Setup: the stated Python minimum, 3.9, is untested.
